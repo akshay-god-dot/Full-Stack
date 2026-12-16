@@ -1,2 +1,2 @@
 # Full-Stack
-this s fullstack development workshop
+this is fullstack development workshop
